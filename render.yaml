@@ -1,0 +1,20 @@
+# Render blueprint for the Tourist Service Marketplace backend.
+# Deploy via: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: tourist-marketplace-api
+    runtime: node
+    rootDir: mobile-app-backend
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 5002
+      - key: MONGO_URI
+        sync: false       # set in Render dashboard, do NOT commit
+      - key: JWT_SECRET
+        generateValue: true

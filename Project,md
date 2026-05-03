@@ -1,0 +1,160 @@
+Tourist Service Marketplace — System Overview
+Introduction
+The Tourist Service Marketplace is a mobile application that connects tourists with service vendors through a centralized digital platform.
+The system allows vendors to publish tourism-related services such as transport, accommodation, guiding, food experiences, and activities. Tourists can browse services, search by location, view ratings and reviews, and make bookings. The platform is supervised by an administrator who manages users, service approvals, locations, and trust verification.
+The main goal of the system is to provide a secure and trusted environment where tourists can easily discover verified services while vendors can promote their offerings.
+________________________________________
+Main User Roles
+Admin
+The administrator manages the overall platform.
+Responsibilities:
+•	Add, edit, and delete users 
+•	Approve or reject vendor accounts 
+•	Remove verification badges 
+•	Approve or reject vendor service listings 
+•	Hide or delete reviews 
+•	Create and delete locations 
+________________________________________
+Tourist
+Tourists are users who browse and book services.
+Responsibilities:
+•	Search services by location 
+•	View verified vendors 
+•	View reviews and ratings 
+•	Filter reviews by star rating 
+•	Make bookings 
+•	Submit reviews after using services 
+________________________________________
+Vendor
+Vendors provide tourism-related services.
+Responsibilities:
+•	Register as vendors 
+•	Submit business verification requests 
+•	List service details 
+•	Receive booking requests 
+•	Confirm or reject bookings based on availability 
+•	View nearby vendors 
+________________________________________
+Major System Components
+________________________________________
+1. User and Role Management
+The system supports three user roles:
+•	Admin 
+•	Tourist 
+•	Vendor 
+Functions
+Admin
+•	Create new user accounts 
+•	Edit user information 
+•	Delete users 
+•	Manage user roles 
+Tourist
+•	Register and log in 
+•	Access tourist features 
+Vendor
+•	Register and log in 
+•	Access vendor features after verification 
+________________________________________
+2. Verification and Trust Management
+Verification ensures that only approved vendors can publicly offer services.
+Workflow
+1.	A user registers as a vendor 
+2.	The vendor account is created with Unverified status 
+3.	A verification request is sent to the admin 
+4.	The admin reviews the request 
+5.	If approved: 
+o	the account status becomes Verified 
+o	the vendor receives a verification badge 
+6.	The admin can remove the verification badge if needed 
+Purpose
+This component improves:
+•	trust 
+•	service quality 
+•	platform safety 
+________________________________________
+3. Review and Rating Management
+Reviews help tourists evaluate vendors before booking.
+Tourist Features
+•	View service reviews 
+•	Submit reviews and ratings 
+•	Filter reviews by: 
+o	1 star 
+o	2 stars 
+o	3 stars 
+o	4 stars 
+o	5 stars 
+Admin Features
+•	Hide inappropriate reviews 
+•	Delete reviews that violate platform rules 
+________________________________________
+4. Geo-location and Search Management
+This component allows location-based service discovery.
+Admin Functions
+•	Create locations 
+•	Delete locations 
+Vendor Functions
+•	View nearby vendors 
+Tourist Functions
+•	Search services by location 
+•	Discover nearby available services 
+________________________________________
+Service Listing Workflow
+Vendor Service Submission
+1.	A vendor logs in 
+2.	The vendor enters service details 
+3.	The vendor submits the service listing 
+4.	The submitted listing is sent to the admin 
+5.	The admin reviews the listing 
+6.	If approved: 
+o	the service becomes visible to tourists 
+7.	If rejected: 
+o	the service remains hidden 
+________________________________________
+Booking Workflow
+Tourist Booking Process
+1.	A tourist logs in 
+2.	The tourist searches available services 
+3.	The tourist selects a service 
+4.	The tourist makes a booking request 
+5.	The booking is sent to the vendor 
+Vendor Action
+•	The vendor checks availability 
+Booking Status
+Pending
+•	default status when request is submitted 
+Confirmed
+•	when the vendor accepts the booking 
+If the vendor has not responded yet, the tourist will continue to see Pending.
+________________________________________
+Overall System Flow
+Vendor registers
+        ↓
+Account created as Unverified
+        ↓
+Admin verifies vendor
+        ↓
+Vendor submits service listing
+        ↓
+Admin approves listing
+        ↓
+Service becomes visible to tourists
+        ↓
+Tourist searches service
+        ↓
+Tourist makes booking
+        ↓
+Vendor checks availability
+        ↓
+Booking becomes Confirmed or remains Pending
+        ↓
+Tourist can submit review and rating
+________________________________________
+Expected Benefits
+The Tourist Service Marketplace provides:
+•	secure vendor verification 
+•	trusted service discovery 
+•	location-based search 
+•	transparent reviews and ratings 
+•	easy booking communication between tourists and vendors 
+•	centralized administrative control
+
